@@ -1,0 +1,15 @@
+sum=2+3+4;
+product = 2*5;
+i=1;
+read(n);
+while (i < n) {
+    if(i % 100 > 0) { a = sum | product; } else { a = sum & product; };
+    a = sum - product;
+    i = i^2;
+};
+a = a / 2;
+product = (sum + i) div 2;
+m = a < product ? 1 : 0;
+print(sum);
+print(product);
+done
